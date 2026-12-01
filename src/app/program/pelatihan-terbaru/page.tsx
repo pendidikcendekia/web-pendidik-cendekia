@@ -90,7 +90,7 @@ export default function PelatihanTerbaruPage() {
           <div className="grid md:grid-cols-2">
             <div className="bg-krem p-3 flex items-center justify-center">
               <img
-                src="/assets/flyer/pamflet-251126.webp"
+                src="/assets/flyer/pamflet-091226.webp"
                 alt="Flyer Pelatihan Terdekat"
                 className="w-full max-w-sm h-auto rounded-2xl shadow-2xl"
               />
@@ -100,15 +100,15 @@ export default function PelatihanTerbaruPage() {
                 PELATIHAN TERDEKAT
               </span>
               <h2 className="text-2xl md:text-3xl font-bold text-biru mb-3">
-                Pemanfaatan AI Gemini untuk Efisiensi Kerja Guru dan Tendik
+                Bedah Hasil Asesmen: Langkah Praktis Menyusun Peta Kebutuhan Belajar Murid
               </h2>
               <p className="text-gray-600 mb-6">
-                Pelatihan praktis untuk membantu guru dan tenaga kependidikan mengeksplorasi dan memanfaatkan Google Gemini sebagai asisten AI dalam mendukung pekerjaan Guru dan Tenaga Pendidik. 
+                Pelatihan peningkatan kompetensi guru dalam membaca contoh hasil asesmen, menghubungkan butir atau tugas dengan tujuan pembelajaran, menemukan pola capaian dan kesulitan, lalu menyusun peta kebutuhan murid serta rancangan tindak lanjut dengan bantuan AI. 
               </p>
               <ul className="space-y-2 mb-6 text-biru">
                 <li>
-                  <i className="fas fa-calendar-day text-buah w-6"></i> Rabu, 25
-                  November 2026
+                  <i className="fas fa-calendar-day text-buah w-6"></i> Rabu, 09
+                  Desember 2026
                 </li>
                 <li>
                   <i className="fas fa-clock text-buah w-6"></i> 19.00 - 21.00
@@ -262,7 +262,7 @@ export default function PelatihanTerbaruPage() {
                   className={`${openAccordion === 0 ? "" : "hidden"} px-5 py-4 text-gray-600 leading-relaxed`}
                 >
                   <p>
-                    Pelatihan praktis untuk membantu guru dan tenaga kependidikan mengeksplorasi dan memanfaatkan Google Gemini sebagai asisten AI dalam mendukung pekerjaan Guru dan Tendik. Peserta akan berlatih menyusun prompt serta menerapkan Gemini untuk membantu penyusunan dokumen, pengolahan informasi dan data, pelaporan, administrasi pembelajaran, dan layanan sekolah.
+                    Kegiatan ini membekali peserta untuk menganalisis hasil asesmen sesuai tujuan pembelajaran guna memetakan kebutuhan dan pola kesulitan murid secara akurat. Melalui penyusunan kelompok dukungan belajar yang fleksibel dan rencana tindak lanjut yang terarah, peserta akan menghasilkan produk nyata berupa LKP, templat peta kebutuhan, serta rencana tindak lanjut yang adaptif untuk diterapkan di kelas.
                   </p>
                 </div>
               </div>
@@ -286,19 +286,19 @@ export default function PelatihanTerbaruPage() {
                   <ul className="space-y-2">
                     <li>
                       <i className="fas fa-check-circle text-buah mr-2"></i>
-                      Pengenalan Gemini AI dan fitur-fitur utamanya.
+                      Menganalisis hasil asesmen dengan bantuan AI
                     </li>
                     <li>
                       <i className="fas fa-check-circle text-buah mr-2"></i>
-                      Teknik penyusunan prompt yang efektif sesuai kebutuhan pekerjaan
+                      Merekap capaian per tujuan pembelajaran.
                     </li>
                     <li>
                       <i className="fas fa-check-circle text-buah mr-2"></i>
-                      Pemanfaatan Gemini untuk mendukung efisiensi tugas dan layanan GTK
+                      Mengidentifikasi pola kesalahan dan miskonsepsi.
                     </li>
                     <li>
                       <i className="fas fa-check-circle text-buah mr-2"></i>
-                      Verifikasi hasil AI dan penerapan AI secara bijak dan bertanggung jawab.
+                      Menyusun peta kebutuhan belajar murid
                     </li>
                   </ul>
                 </div>

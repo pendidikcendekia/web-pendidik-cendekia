@@ -394,7 +394,7 @@ export default function MandiriBelajarPage() {
             <div className="bg-white rounded-3xl border border-krem shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col">
               <div className="bg-krem p-3">
                 <img
-                  src="/assets/flyer/draft-pamflet-091226.webp"
+                  src="/assets/flyer/pamflet-091226.webp"
                   alt="Flyer Webinar Batch 3"
                   className="w-full h-96 md:h-[28rem] object-contain rounded-xl shadow-2xl"
                 />
@@ -409,10 +409,10 @@ export default function MandiriBelajarPage() {
                   </span>
                 </div>
                 <h3 className="font-bold text-biru text-lg mb-6">
-                  Pemanfaatan Sumber Belajar Ruang Murid
+                  Bedah Hasil Asesmen: Langkah Praktis Menyusun Peta Kebutuhan Belajar Murid
                 </h3>
                 <a
-                  href="https://wa.me/628991945123?text=Halo%20Admin%20Pendidik%20Cendekia%2C%20saya%20ingin%20belajar%20mandiri%20topik%20Pemanfaatan%20Ruang%20Murid%20dan%20PID."
+                  href="https://wa.me/628991945123?text=Halo%20Admin%20Pendidik%20Cendekia%2C%20saya%20ingin%20daftar%20Webinar%20Langkah%20Praktis%20Memetakan%20Kebutuhan%20Murid."
                   target="_blank"
                   className="mt-auto bg-buah text-white font-bold py-3 rounded-full text-center hover:bg-biru transition"
                 >
