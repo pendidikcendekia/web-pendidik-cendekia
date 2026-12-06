@@ -6,8 +6,6 @@ import styles from "./SertifikatWebinar.module.css";
 type Props = {
   wa: string;
   waTampil: string;
-  googleAdsId?: string;
-  conversionLabel?: string;
 };
 
 const temaList = [
@@ -90,7 +88,7 @@ function fallbackDataUri(type: string): string {
   return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
 }
 
-export default function SertifikatWebinar({ wa, waTampil, googleAdsId, conversionLabel }: Props) {
+export default function SertifikatWebinar({ wa, waTampil }: Props) {
   const [nama, setNama] = useState("");
   const [instansi, setInstansi] = useState("");
   const [provinsi, setProvinsi] = useState("");
@@ -126,20 +124,13 @@ export default function SertifikatWebinar({ wa, waTampil, googleAdsId, conversio
     setTimeout(() => document.getElementById("namaLengkap")?.focus(), 450);
   }
 
-  function lacakKonversi() {
+  function lacakKlik() {
     const gtag = (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag;
-    gtag?.("event", "generate_lead", {
+    gtag?.("event", "klik_form_whatsapp", {
       event_category: "Mandiri_Belajar_Campaign",
       event_label: "WhatsApp_Submission",
       value: selected.length,
     });
-    if (googleAdsId && conversionLabel) {
-      gtag?.("event", "conversion", {
-        send_to: `${googleAdsId}/${conversionLabel}`,
-        value: 1.0,
-        currency: "IDR",
-      });
-    }
   }
 
   function kirim(e: React.FormEvent<HTMLFormElement>) {
@@ -171,7 +162,7 @@ ${formattedThemes}
 
 Mohon informasi langkah selanjutnya untuk akses rekaman materi dan penerbitan e-sertifikat. Terima kasih.`;
 
-    lacakKonversi();
+    lacakKlik();
     window.open(`https://wa.me/${wa}?text=${encodeURIComponent(pesan)}`, "_blank", "noopener,noreferrer");
   }
 

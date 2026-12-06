@@ -19,20 +19,13 @@ export const metadata: Metadata = {
 const tracking = {
   googleTagId: "GTM-TJDSV9JH",
   googleAdsId: "AW-18564792599",
-  // Isi conversionLabel saat action conversion Google Ads untuk campaign ini sudah dibuat.
-  conversionLabel: "",
 };
 
 export default function SertifikatWebinarPage() {
   return (
     <>
       <GoogleTagIklan tracking={tracking} />
-      <SertifikatWebinar
-        wa="628991945123"
-        waTampil="0899-1945-123"
-        googleAdsId={tracking.googleAdsId}
-        conversionLabel={tracking.conversionLabel}
-      />
+      <SertifikatWebinar wa="628991945123" waTampil="0899-1945-123" />
     </>
   );
 }
