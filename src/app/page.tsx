@@ -60,6 +60,8 @@ export default function Beranda() {
         </div>
       </section>
 
+      <DokumentasiKegiatan />
+
       {/* PELATIHAN TERBARU */}
       <section className="py-6 md:py-12 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -357,8 +359,6 @@ export default function Beranda() {
           </div>
         </div>
       </section>
-
-      <DokumentasiKegiatan />
 
       {/* TESTIMONI */}
       <section className="py-6 md:py-12 bg-white">

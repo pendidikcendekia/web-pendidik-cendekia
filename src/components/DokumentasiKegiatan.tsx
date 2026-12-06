@@ -10,14 +10,20 @@ const images = [
 export default function DokumentasiKegiatan() {
   const items = [...images, ...images];
   return (
-    <section className="py-10 bg-[#f8fafc] border-y border-[#e2e8f0] overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-5">
-        <span className="inline-block text-[11px] font-extrabold uppercase tracking-[0.7px] text-buah mb-1">
-          Rekam Jejak Pelaksanaan
-        </span>
-        <h2 className="text-[20px] md:text-2xl font-extrabold text-biru">
-          Dokumentasi Kegiatan Pelatihan
-        </h2>
+    <section className="py-6 md:py-12 bg-[#f8fafc] border-y border-[#e2e8f0] overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-8">
+          <span className="inline-block bg-white text-buah text-sm font-semibold px-4 py-1.5 rounded-full mb-3">
+            REKAM JEJAK PELAKSANAAN
+          </span>
+          <h2 className="text-3xl md:text-4xl font-bold text-biru">
+            Dokumentasi Kegiatan Pelatihan
+          </h2>
+          <p className="text-gray-500 mt-3">
+            Suasana sesi pembelajaran daring bersama narasumber dan peserta guru dari berbagai daerah.
+          </p>
+          <div className="w-20 h-1 bg-buah mx-auto rounded-full mt-5"></div>
+        </div>
       </div>
       <div className="marquee-viewport">
         <div className="marquee-track-doc">
