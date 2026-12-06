@@ -12,26 +12,27 @@ type Props = {
 
 const temaList = [
   {
-    value:
-      "Batch 1: Pemanfaatan AI Gemini untuk Efisiensi Kerja Guru dan Tendik (32 JP)",
-    label: "Pemanfaatan AI Gemini untuk Efisiensi Kerja Guru dan Tendik (32 JP)",
-    badge: "Batch 1 • 32 JP",
+    value: "Eksplorasi dan Pemanfaatan Canva AI (11 November 2026)",
+    label: "Eksplorasi dan Pemanfaatan Canva AI",
+    badge: "11 November 2026",
     popular: false,
   },
   {
-    value:
-      "Batch 2: Penyusunan Perangkat Ajar & Asesmen Pembelajaran Mendalam (32 JP)",
-    label:
-      "Penyusunan Perangkat Ajar & Asesmen Pembelajaran Mendalam (32 JP)",
-    badge: "Batch 2 • 32 JP",
-    popular: true,
+    value: "Pemanfaatan AI Gemini untuk Efisiensi Kerja Guru dan Tendik (25 November 2026)",
+    label: "Pemanfaatan AI Gemini untuk Efisiensi Kerja Guru dan Tendik",
+    badge: "25 November 2026",
+    popular: false,
   },
   {
-    value:
-      "Batch 3: Pengembangan Media Pembelajaran Interaktif Berbasis Digital (32 JP)",
-    label:
-      "Pengembangan Media Pembelajaran Interaktif Berbasis Digital (32 JP)",
-    badge: "Batch 3 • 32 JP",
+    value: "Bedah Hasil Asesmen : Langkah Praktis Menyusun Peta Kebutuhan Belajar Murid (9 Desember 2026)",
+    label: "Bedah Hasil Asesmen : Langkah Praktis Menyusun Peta Kebutuhan Belajar Murid",
+    badge: "9 Desember 2026",
+    popular: false,
+  },
+  {
+    value: "Desain Pembelajaran Mendalam : Mewujudkan Peta Kebutuhan Murid ke Rencana Ajar Berbantuan AI (23 Desember 2026)",
+    label: "Desain Pembelajaran Mendalam : Mewujudkan Peta Kebutuhan Murid ke Rencana Ajar Berbantuan AI",
+    badge: "23 Desember 2026",
     popular: false,
   },
 ];
@@ -95,7 +96,7 @@ export default function SertifikatWebinar({ wa, waTampil, googleAdsId, conversio
   const [provinsi, setProvinsi] = useState("");
   const [waPeserta, setWaPeserta] = useState("");
   const [email, setEmail] = useState("");
-  const [selected, setSelected] = useState<number[]>([1]);
+  const [selected, setSelected] = useState<number[]>([0]);
   const [error, setError] = useState("");
   const [viewer, setViewer] = useState<{ src: string; title: string; fallback: string } | null>(null);
 
@@ -174,12 +175,13 @@ Mohon informasi langkah selanjutnya untuk akses rekaman materi dan penerbitan e-
     window.open(`https://wa.me/${wa}?text=${encodeURIComponent(pesan)}`, "_blank", "noopener,noreferrer");
   }
 
-  const heroFlyer = "https://pendidikcendekia.id/assets/flyer/contohsertifikat-091226.webp";
+  const heroFlyer = "https://pendidikcendekia.id/assets/flyer/flyersertifikatwebinar.webp";
   const certImg = "https://pendidikcendekia.id/assets/flyer/contoh-sertifikat-1.webp";
   const batchFlyers = [
-    { src: "https://pendidikcendekia.id/assets/flyer/pamflet-111126.webp", date: "BATCH 1 • 11 NOVEMBER 2026 • 32 JP", title: "Pemanfaatan AI Gemini untuk Efisiensi Kerja Guru dan Tendik", desc: "Praktik menyusun modul ajar, rubrik KKTP, soal asesmen, dan administrasi sekolah secara efisien." },
-    { src: "https://pendidikcendekia.id/assets/flyer/pamflet-251126.webp", date: "BATCH 2 • 25 NOVEMBER 2026 • 32 JP", title: "Penyusunan Perangkat Ajar & Asesmen Pembelajaran Mendalam", desc: "Panduan sistematis merancang tujuan pembelajaran, aktivitas kelas bermakna, dan evaluasi." },
-    { src: "https://pendidikcendekia.id/assets/flyer/pamflet-091226.webp", date: "BATCH 3 • 09 DESEMBER 2026 • 32 JP", title: "Pengembangan Media Pembelajaran Interaktif Berbasis Digital", desc: "Strategi merancang bahan tayang, kuis interaktif, dan LKPD digital yang meningkatkan partisipasi siswa." },
+    { src: "https://pendidikcendekia.id/assets/flyer/pamflet-111126.webp", date: "11 November 2026", title: "Eksplorasi dan Pemanfaatan Canva AI" },
+    { src: "https://pendidikcendekia.id/assets/flyer/pamflet-251126.webp", date: "25 November 2026", title: "Pemanfaatan AI Gemini untuk Efisiensi Kerja Guru dan Tendik" },
+    { src: "https://pendidikcendekia.id/assets/flyer/pamflet-091226.webp", date: "9 Desember 2026", title: "Bedah Hasil Asesmen : Langkah Praktis Menyusun Peta Kebutuhan Belajar Murid" },
+    { src: "https://pendidikcendekia.id/assets/flyer/pamflet-231226.webp", date: "23 Desember 2026", title: "Desain Pembelajaran Mendalam : Mewujudkan Peta Kebutuhan Murid ke Rencana Ajar Berbantuan AI" },
   ];
 
   return (
@@ -256,7 +258,7 @@ Mohon informasi langkah selanjutnya untuk akses rekaman materi dan penerbitan e-
                   <label className={styles.fieldLabel} style={{ marginBottom: 0 }}>Pilih Tema Pelatihan (Bisa lebih dari satu) *</label>
                   <label className={styles.selectAllLabel}>
                     <input type="checkbox" checked={allChecked} onChange={toggleAll} />
-                    <span>Pilih Semua (3 Tema)</span>
+                    <span>Pilih Semua (4 Tema)</span>
                   </label>
                 </div>
                 <div className={styles.themeList}>
@@ -339,7 +341,6 @@ Mohon informasi langkah selanjutnya untuk akses rekaman materi dan penerbitan e-
                   <div>
                     <div className={styles.batchDate}>{b.date}</div>
                     <h3 className={styles.batchTitle}>{b.title}</h3>
-                    <p className={styles.batchDesc}>{b.desc}</p>
                   </div>
                   <div className={styles.batchActions}>
                     <button type="button" className={styles.btnOutline} onClick={() => openLightbox(b.src, b.title, "flyer")}>Lihat Flyer</button>

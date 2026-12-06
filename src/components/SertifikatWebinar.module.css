@@ -157,8 +157,8 @@
 .heroFlyerMedia {
   width: 100%;
   flex: 1;
-  min-height: 290px;
-  max-height: 410px;
+  min-height: 320px;
+  max-height: 480px;
   border-radius: 12px;
   overflow: hidden;
   background: #0b162c;
@@ -281,37 +281,37 @@
   background: #ffffff;
   border: 1px solid var(--pc-border);
   border-radius: var(--radius-xl);
-  padding: 20px;
+  padding: 16px;
   box-shadow: var(--shadow-md);
   display: grid;
   grid-template-columns: 1fr;
   gap: 24px;
   align-items: stretch;
 }
-@media (min-width: 860px) { .certShowcase { grid-template-columns: 1.08fr 0.92fr; padding: 28px; gap: 28px; } }
+@media (min-width: 860px) { .certShowcase { grid-template-columns: 0.95fr 1.05fr; padding: 20px; gap: 20px; align-items: start; } }
 .certFrame { width: 100%; height: 100%; background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; justify-content: space-between; }
 .certFrameBar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; gap: 8px; flex-shrink: 0; }
 .certTag { font-size: 11.5px; font-weight: 700; color: #16528f; background: #ffffff; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--pc-border); }
 .btnCertZoom { background: #16528f; color: #ffffff; border: none; border-radius: 6px; padding: 5px 12px; font-size: 11.5px; font-weight: 700; cursor: pointer; transition: background 0.2s; }
 .btnCertZoom:hover { background: #1a6fb5; }
-.certImgContainer { width: 100%; flex: 1; min-height: 240px; border-radius: 10px; overflow: hidden; border: 1px solid #cbd5e1; background: #e2e8f0; display: flex; align-items: center; justify-content: center; cursor: zoom-in; }
+.certImgContainer { width: 100%; flex: 1; min-height: 190px; max-height: 320px; border-radius: 10px; overflow: hidden; border: 1px solid #cbd5e1; background: #e2e8f0; display: flex; align-items: center; justify-content: center; cursor: zoom-in; }
 .certImgContainer img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .facilityGrid { display: grid; grid-template-columns: 1fr; gap: 12px; height: 100%; }
 @media (min-width: 560px) { .facilityGrid { grid-template-columns: 1fr 1fr; } }
-.facilityCard { background: #f8fafc; border: 1px solid var(--pc-border); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; justify-content: center; }
-.facilityNum { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 7px; background: #16528f; color: #ffb199; font-size: 11.5px; font-weight: 800; margin-bottom: 9px; }
-.facilityCard h3 { font-size: 14.5px; font-weight: 800; color: #16528f; margin: 0 0 5px; }
-.facilityCard p { font-size: 12.5px; color: var(--pc-text-muted); line-height: 1.5; margin: 0; }
+.facilityCard { background: #f8fafc; border: 1px solid var(--pc-border); border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; justify-content: center; }
+.facilityNum { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 7px; background: #16528f; color: #ffb199; font-size: 11px; font-weight: 800; margin-bottom: 7px; }
+.facilityCard h3 { font-size: 13.5px; font-weight: 800; color: #16528f; margin: 0 0 4px; }
+.facilityCard p { font-size: 12px; color: var(--pc-text-muted); line-height: 1.45; margin: 0; }
 
 .archiveSection { background: #ffffff; border-top: 1px solid var(--pc-border); border-bottom: 1px solid var(--pc-border); padding: 44px 0; }
 .batchGrid { display: grid; grid-template-columns: 1fr; gap: 20px; }
-@media (min-width: 768px) { .batchGrid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 768px) { .batchGrid { grid-template-columns: repeat(4, 1fr); } }
 .batchCard { background: #f8fafc; border: 1px solid var(--pc-border); border-radius: var(--radius-lg); overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow-sm); }
-.batchPoster { width: 100%; aspect-ratio: 4 / 5; max-height: 290px; background: #16528f; overflow: hidden; cursor: zoom-in; border-bottom: 1px solid var(--pc-border); }
+.batchPoster { width: 100%; aspect-ratio: 4 / 5; max-height: 260px; background: #16528f; overflow: hidden; cursor: zoom-in; border-bottom: 1px solid var(--pc-border); }
 .batchPoster img { width: 100%; height: 100%; object-fit: cover; }
-.batchBody { padding: 16px; display: flex; flex-direction: column; flex: 1; justify-content: space-between; }
+.batchBody { padding: 14px; display: flex; flex-direction: column; flex: 1; justify-content: space-between; gap: 10px; }
 .batchDate { font-size: 11px; font-weight: 800; color: #f75624; margin-bottom: 4px; }
-.batchTitle { font-size: 15px; font-weight: 800; color: #16528f; line-height: 1.35; margin: 0 0 8px; }
+.batchTitle { font-size: 13.5px; font-weight: 800; color: #16528f; line-height: 1.35; margin: 0; }
 .batchDesc { font-size: 12px; color: var(--pc-text-muted); margin: 0 0 14px; }
 .batchActions { display: grid; grid-template-columns: 1fr 1.35fr; gap: 8px; }
 .btnOutline { background: #ffffff; border: 1px solid #cbd5e1; color: #334155; border-radius: 9px; padding: 9px 10px; font-size: 12px; font-weight: 700; cursor: pointer; }
