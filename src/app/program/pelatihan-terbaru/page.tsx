@@ -448,49 +448,8 @@ export default function PelatihanTerbaruPage() {
               <div className="grid md:grid-cols-2">
                 <div className="bg-krem p-3 flex items-center justify-center">
                   <img
-                  src="/assets/flyer/thumbnail-251126.webp"
-                  alt="Flyer Webinar Batch 2"
-                  className="w-full aspect-video object-contain rounded-xl shadow-2xl"
-                  />
-                </div>
-                <div className="p-6 md:p-8 flex flex-col justify-center">
-                  <span className="inline-block bg-buah text-white text-xs font-bold tracking-wider px-3 py-1 rounded-full mb-3">
-                    WEBINAR
-                  </span>
-                  <h3 className="text-xl md:text-2xl font-bold text-biru mb-3">
-                    Pemanfaatan AI Gemini untuk Efisiensi Kerja Guru dan Tendik
-                  </h3>
-                  <ul className="space-y-2 mb-6 text-biru">
-                    <li>
-                      <i className="fas fa-calendar-day text-buah w-6"></i>{" "}
-                      Rabu, 25 November 2026
-                    </li>
-                    <li>
-                      <i className="fas fa-clock text-buah w-6"></i> 19.00 -
-                      21.00 WIB
-                    </li>
-                    <li>
-                      <i className="fas fa-video text-buah w-6"></i> Via Zoom
-                      Meeting
-                    </li>
-                  </ul>
-                  <a
-                    href="https://wa.me/628991945123?text=Halo%20Admin%20Pendidik%20Cendekia%2C%20saya%20ingin%20daftar%20Webinar%20Pemanfaatan%20Ai%20Gemini"
-                    target="_blank"
-                    className="inline-block bg-buah text-white font-bold px-8 py-3 rounded-full hover:bg-biru transition text-center"
-                  >
-                    Daftar Sekarang
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-white rounded-3xl border border-krem shadow-sm hover:shadow-lg transition overflow-hidden">
-              <div className="grid md:grid-cols-2">
-                <div className="bg-krem p-3 flex items-center justify-center">
-                  <img
                   src="/assets/flyer/newthumbnail-091226.webp"
-                  alt="Flyer Webinar Batch 3"
+                  alt="Flyer Webinar Bedah Hasil Asesmen"
                   className="w-full aspect-video object-contain rounded-xl shadow-2xl"
                   />
                 </div>
@@ -517,6 +476,47 @@ export default function PelatihanTerbaruPage() {
                   </ul>
                   <a
                     href="https://wa.me/628991945123?text=Halo%20Admin%20Pendidik%20Cendekia%2C%20saya%20ingin%20daftar%20Webinar%20Langkah%20Praktis%20Memetakan%20Kebutuhan%20Murid."
+                    target="_blank"
+                    className="inline-block bg-buah text-white font-bold px-8 py-3 rounded-full hover:bg-biru transition text-center"
+                  >
+                    Daftar Sekarang
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-white rounded-3xl border border-krem shadow-sm hover:shadow-lg transition overflow-hidden">
+              <div className="grid md:grid-cols-2">
+                <div className="bg-krem p-3 flex items-center justify-center">
+                  <img
+                  src="/assets/flyer/thumbnail-231226.webp"
+                  alt="Flyer Webinar Desain Pembelajaran Mendalam"
+                  className="w-full aspect-video object-contain rounded-xl shadow-2xl"
+                  />
+                </div>
+                <div className="p-6 md:p-8 flex flex-col justify-center">
+                  <span className="inline-block bg-buah text-white text-xs font-bold tracking-wider px-3 py-1 rounded-full mb-3">
+                    WEBINAR
+                  </span>
+                  <h3 className="text-xl md:text-2xl font-bold text-biru mb-3">
+                    Desain Pembelajaran Mendalam : Mewujudkan Peta Kebutuhan Murid ke Rencana Ajar Berbantuan AI
+                  </h3>
+                  <ul className="space-y-2 mb-6 text-biru">
+                    <li>
+                      <i className="fas fa-calendar-day text-buah w-6"></i>{" "}
+                      Rabu, 23 Desember 2026
+                    </li>
+                    <li>
+                      <i className="fas fa-clock text-buah w-6"></i> 19.00 -
+                      21.00 WIB
+                    </li>
+                    <li>
+                      <i className="fas fa-video text-buah w-6"></i> Via Zoom
+                      Meeting
+                    </li>
+                  </ul>
+                  <a
+                    href="https://wa.me/628991945123?text=Halo%20Admin%20Pendidik%20Cendekia%2C%20saya%20ingin%20daftar%20Webinar%20Desain%20Pembelajaran%20Mendalam"
                     target="_blank"
                     className="inline-block bg-buah text-white font-bold px-8 py-3 rounded-full hover:bg-biru transition text-center"
                   >

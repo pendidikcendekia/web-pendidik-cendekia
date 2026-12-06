@@ -79,3 +79,19 @@ body {
   background: linear-gradient(180deg, rgba(255,255,255,0), rgba(255,255,255,0.18));
   pointer-events: none;
 }
+
+/* ==== MARQUEE DOKUMENTASI ==== */
+.marquee-viewport { width: 100%; overflow: hidden; position: relative; padding: 4px 0; }
+@keyframes marqueeDoc {
+  0% { transform: translate3d(0,0,0); }
+  100% { transform: translate3d(-50%,0,0); }
+}
+.marquee-track-doc {
+  display: flex;
+  width: max-content;
+  gap: 16px;
+  animation: marqueeDoc 26s linear infinite;
+  will-change: transform;
+}
+.marquee-viewport:hover .marquee-track-doc,
+.marquee-viewport:active .marquee-track-doc { animation-play-state: paused; }

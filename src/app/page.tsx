@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ChannelSection from "@/components/ChannelSection";
+import DokumentasiKegiatan from "@/components/DokumentasiKegiatan";
 
 export const metadata: Metadata = {
   title: "Beranda",
@@ -50,8 +51,8 @@ export default function Beranda() {
             </div>
             <div className="flex justify-center">
               <img
-                src="/assets/flyer/pamflet-091226.webp"
-                alt="Flyer Pendidik Cendekia"
+                src="/assets/flyer/pamflet-paket-des-26.webp"
+                alt="Flyer Paket Pelatihan Desember 2026"
                 className="w-full max-w-xs h-auto rounded-2xl shadow-2xl"
               />
             </div>
@@ -79,44 +80,8 @@ export default function Beranda() {
             <div className="bg-white rounded-3xl border border-krem shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col">
               <div className="bg-krem p-3">
                 <img
-                  src="/assets/flyer/pamflet-111126.webp"
-                  alt="Flyer Webinar Batch 1"
-                  className="w-full h-96 md:h-[28rem] object-contain rounded-xl shadow-2xl"
-                />
-              </div>
-              <div className="p-6 flex flex-col flex-grow">
-                <div className="flex flex-wrap items-center gap-2 mb-3">
-                  <span className="inline-block bg-buah text-white text-xs font-bold tracking-wider px-3 py-1 rounded-full">
-                    WEBINAR
-                  </span>
-                  <span className="inline-block border-2 border-buah text-buah text-xs font-bold px-3 py-0.5 rounded-full">
-                    32 JP
-                  </span>
-                </div>
-                <h3 className="font-bold text-biru text-lg mb-6">
-                  Eksplorasi dan Pemanfaatan Canva AI dalam Pengembangan Media Pembelajaran
-                </h3>
-                <p className="text-gray-500 text-xs mb-3">
-                  📅 Rabu, 11 November 2026 | 🕐 19.00 WIB
-                </p>
-                <div className="flex items-center justify-between gap-2 mb-6">
-                  <span className="text-buah font-bold">Hubungi Admin</span>
-                  <a
-                    href="https://wa.me/628991945123?text=Halo,%20saya%20ingin%20daftar%20Webinar%20Canva%20Ai"
-                    target="_blank"
-                    className="bg-buah text-white px-4 py-2 rounded-full text-sm font-semibold hover:bg-biru transition"
-                  >
-                    Daftar via WhatsApp →
-                  </a>
-                </div>
-              </div>
-            </div>
-            {/* Pelatihan 2 */}
-            <div className="bg-white rounded-3xl border border-krem shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col">
-              <div className="bg-krem p-3">
-                <img
                   src="/assets/flyer/pamflet-251126.webp"
-                  alt="Flyer Webinar Batch 2"
+                  alt="Flyer Webinar Pemanfaatan AI Gemini"
                   className="w-full h-96 md:h-[28rem] object-contain rounded-xl shadow-2xl"
                 />
               </div>
@@ -147,12 +112,12 @@ export default function Beranda() {
                 </div>
               </div>
             </div>
-            {/* Pelatihan 3 */}
+            {/* Pelatihan 2 */}
             <div className="bg-white rounded-3xl border border-krem shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col">
               <div className="bg-krem p-3">
                 <img
                   src="/assets/flyer/pamflet-091226.webp"
-                  alt="Flyer Webinar Batch 3"
+                  alt="Flyer Webinar Bedah Hasil Asesmen"
                   className="w-full h-96 md:h-[28rem] object-contain rounded-xl shadow-2xl"
                 />
               </div>
@@ -175,6 +140,42 @@ export default function Beranda() {
                   <span className="text-buah font-bold">Hubungi Admin</span>
                   <a
                     href="https://wa.me/628991945123?text=Halo%20Admin%20Pendidik%20Cendekia%2C%20saya%20ingin%20daftar%20Webinar%20Langkah%20Praktis%20Memetakan%20Kebutuhan%20Murid"
+                    target="_blank"
+                    className="bg-buah text-white px-4 py-2 rounded-full text-sm font-semibold hover:bg-biru transition"
+                  >
+                    Daftar via WhatsApp →
+                  </a>
+                </div>
+              </div>
+            </div>
+            {/* Pelatihan 3 */}
+            <div className="bg-white rounded-3xl border border-krem shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col">
+              <div className="bg-krem p-3">
+                <img
+                  src="/assets/flyer/pamflet-231226.webp"
+                  alt="Flyer Webinar Desain Pembelajaran Mendalam"
+                  className="w-full h-96 md:h-[28rem] object-contain rounded-xl shadow-2xl"
+                />
+              </div>
+              <div className="p-6 flex flex-col flex-grow">
+                <div className="flex flex-wrap items-center gap-2 mb-3">
+                  <span className="inline-block bg-buah text-white text-xs font-bold tracking-wider px-3 py-1 rounded-full">
+                    WEBINAR
+                  </span>
+                  <span className="inline-block border-2 border-buah text-buah text-xs font-bold px-3 py-0.5 rounded-full">
+                    32 JP
+                  </span>
+                </div>
+                <h3 className="font-bold text-biru text-lg mb-6">
+                  Desain Pembelajaran Mendalam : Mewujudkan Peta Kebutuhan Murid ke Rencana Ajar Berbantuan AI
+                </h3>
+                <p className="text-gray-500 text-xs mb-3">
+                  📅 Rabu, 23 Desember 2026 | 🕐 19.00 WIB
+                </p>
+                <div className="flex items-center justify-between gap-2 mb-6">
+                  <span className="text-buah font-bold">Hubungi Admin</span>
+                  <a
+                    href="https://wa.me/628991945123?text=Halo%20Admin%20Pendidik%20Cendekia%2C%20saya%20ingin%20daftar%20Webinar%20Desain%20Pembelajaran%20Mendalam"
                     target="_blank"
                     className="bg-buah text-white px-4 py-2 rounded-full text-sm font-semibold hover:bg-biru transition"
                   >
@@ -356,6 +357,8 @@ export default function Beranda() {
           </div>
         </div>
       </section>
+
+      <DokumentasiKegiatan />
 
       {/* TESTIMONI */}
       <section className="py-6 md:py-12 bg-white">
