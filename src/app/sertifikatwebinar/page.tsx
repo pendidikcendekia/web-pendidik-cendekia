@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import GoogleTagIklan from "@/components/GoogleTagIklan";
 import SertifikatWebinar from "@/components/SertifikatWebinar";
 
 export const metadata: Metadata = {
@@ -15,6 +16,15 @@ export const metadata: Metadata = {
   },
 };
 
+const tracking = {
+  googleTagId: "G-R48XP79CRQ",
+};
+
 export default function SertifikatWebinarPage() {
-  return <SertifikatWebinar wa="628991945123" waTampil="0899-1945-123" />;
+  return (
+    <>
+      <GoogleTagIklan tracking={tracking} />
+      <SertifikatWebinar wa="628991945123" waTampil="0899-1945-123" />
+    </>
+  );
 }
