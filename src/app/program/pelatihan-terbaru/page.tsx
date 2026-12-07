@@ -74,12 +74,6 @@ export default function PelatihanTerbaruPage() {
                 >
                   Daftar Sekarang
                 </a>
-                <a
-                  href="#pelatihan-lainnya"
-                  className="bg-transparent border-2 border-buah text-buah font-bold px-8 py-3 rounded-full hover:bg-buah hover:text-white transition text-center"
-                >
-                  Lihat Detail
-                </a>
               </div>
             </div>
           </div>

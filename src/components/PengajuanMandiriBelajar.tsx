@@ -33,6 +33,7 @@ export default function PengajuanMandiriBelajar({
   const [selected, setSelected] = useState<string[]>([]);
   const [temaOpen, setTemaOpen] = useState(false);
   const [error, setError] = useState("");
+  const [terkirim, setTerkirim] = useState(false);
 
   const semuaTerpilih = useMemo(
     () => TEMA_LALU.length > 0 && selected.length === TEMA_LALU.length,
@@ -47,6 +48,18 @@ export default function PengajuanMandiriBelajar({
 
   function toggleSemua() {
     setSelected(semuaTerpilih ? [] : TEMA_LALU.map((t) => t.id));
+  }
+
+  function resetForm() {
+    setNama("");
+    setInstansi("");
+    setProvinsi("");
+    setWaPeserta("");
+    setEmail("");
+    setSelected([]);
+    setTemaOpen(false);
+    setError("");
+    setTerkirim(false);
   }
 
   function kirim(e: React.FormEvent<HTMLFormElement>) {
@@ -85,6 +98,8 @@ export default function PengajuanMandiriBelajar({
       "_blank",
       "noopener,noreferrer",
     );
+
+    setTerkirim(true);
   }
 
   return (
@@ -100,7 +115,26 @@ export default function PengajuanMandiriBelajar({
         </p>
       </div>
 
-      <form onSubmit={kirim} noValidate>
+      {terkirim ? (
+        <div className="mx-auto max-w-xl py-6 text-center">
+          <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-green-100">
+            <i className="fas fa-check text-2xl text-green-600"></i>
+          </div>
+          <h3 className="mb-2 text-xl font-bold text-green-800">Terima kasih!</h3>
+          <p className="text-sm text-gray-600">
+            Formulir pengajuan Anda telah terkirim. Admin akan menghubungi via
+            WhatsApp untuk proses selanjutnya.
+          </p>
+          <button
+            type="button"
+            onClick={resetForm}
+            className="mt-5 inline-block rounded-full border-2 border-buah px-6 py-2.5 text-sm font-bold text-buah transition hover:bg-buah hover:text-white"
+          >
+            Edit atau Daftarkan Orang Lain
+          </button>
+        </div>
+      ) : (
+        <form onSubmit={kirim} noValidate>
         <div className="space-y-4">
           <div>
             <label htmlFor="mb-nama" className={kelasLabel}>
@@ -285,6 +319,7 @@ export default function PengajuanMandiriBelajar({
           konfirmasi.
         </p>
       </form>
+      )}
     </div>
   );
 }
