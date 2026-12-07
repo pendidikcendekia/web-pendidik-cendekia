@@ -1,62 +1,7 @@
-"use client";
-
 import Link from "next/link";
-import { useState } from "react";
+import FormulirPelatihanTerbaru from "@/components/FormulirPelatihanTerbaru";
 
 export default function PelatihanTerbaruPage() {
-  const [formSubmitted, setFormSubmitted] = useState(false);
-  const [openAccordion, setOpenAccordion] = useState<number | null>(null);
-
-  const [name, setName] = useState("");
-  const [email, setEmail] = useState("");
-  const [wa, setWa] = useState("");
-  const [instansi, setInstansi] = useState("");
-  const [provinsi, setProvinsi] = useState("");
-
-  function handleSubmit(e: React.FormEvent) {
-    e.preventDefault();
-    if (!name || !email || !wa) {
-      alert("Mohon lengkapi nama, email, dan nomor WA.");
-      return;
-    }
-
-    const msg = encodeURIComponent(
-      "Halo Admin Pendidik Cendekia, saya daftar Pelatihan Terbaru Pendidik Cendekia.\n" +
-        "Nama: " +
-        name +
-        "\n" +
-        "Email: " +
-        email +
-        "\n" +
-        "WA: " +
-        wa +
-        "\n" +
-        "Instansi: " +
-        instansi +
-        "\n" +
-        "Asal Provinsi: " +
-        provinsi +
-        "\n\n" +
-        "Mohon info lebih lanjut untuk pembayaran dan link kelas."
-    );
-
-    window.open("https://wa.me/628991945123?text=" + msg, "_blank");
-    setFormSubmitted(true);
-  }
-
-  function resetForm() {
-    setFormSubmitted(false);
-    setName("");
-    setEmail("");
-    setWa("");
-    setInstansi("");
-    setProvinsi("");
-  }
-
-  function toggleAccordion(i: number) {
-    setOpenAccordion((prev) => (prev === i ? null : i));
-  }
-
   return (
     <>
       {/* ===== HERO PELATIHAN TERBARU ===== */}
@@ -130,7 +75,7 @@ export default function PelatihanTerbaruPage() {
                   Daftar Sekarang
                 </a>
                 <a
-                  href="#detail-kegiatan"
+                  href="#pelatihan-lainnya"
                   className="bg-transparent border-2 border-buah text-buah font-bold px-8 py-3 rounded-full hover:bg-buah hover:text-white transition text-center"
                 >
                   Lihat Detail
@@ -141,226 +86,36 @@ export default function PelatihanTerbaruPage() {
         </div>
       </section>
 
-      {/* ===== DETAIL KEGIATAN ===== */}
-      <section id="detail-kegiatan" className="bg-white">
+      {/* ===== FORMULIR PENDAFTARAN ===== */}
+      <section id="formulir" className="bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <div className="text-center mb-8">
             <span className="inline-block bg-krem text-buah text-sm font-semibold px-4 py-1.5 rounded-full mb-3">
-              FORMULIR &amp; DETAIL
+              FORMULIR PENDAFTARAN
             </span>
             <h2 className="text-3xl md:text-4xl font-bold text-biru">
-              Formulir dan Detail Kegiatan
+              Formulir Pendaftaran Pelatihan
             </h2>
             <p className="text-gray-500 mt-3 max-w-xl mx-auto">
-              Informasi lengkap pelatihan dan pendaftaran
+              Isi identitas Anda dan pilih tema pelatihan yang ingin diikuti.
             </p>
             <div className="w-20 h-1 bg-buah mx-auto rounded-full mt-5"></div>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8 items-start">
-            {/* KOLOM KIRI: FORM DAFTAR */}
-            <div
-              id="formulir"
-              className="bg-krem rounded-3xl border border-buah/20 p-6 md:p-8"
-            >
-              <div className="bg-biru text-white rounded-2xl px-5 py-4 mb-6">
-                <h3 className="text-xl md:text-2xl font-bold">
-                  <i className="fas fa-pen-to-square mr-2"></i>Pendaftaran
-                  Pelatihan Terbaru
-                </h3>
-                <p className="text-white/80 text-sm mt-1">
-                  Isi data di bawah, klik Kirim. Data otomatis terkirim ke
-                  WhatsApp admin untuk konfirmasi Pendaftaran.
-                </p>
-              </div>
-              {formSubmitted ? (
-                <div className="text-center bg-green-50 border border-green-200 rounded-2xl p-6">
-                  <h3 className="text-green-800 font-bold mb-2">
-                    Terima kasih!
-                  </h3>
-                  <p className="text-green-700 text-sm">
-                    Pendaftaran Anda telah dikirim. Admin akan menghubungi via
-                    WhatsApp untuk proses selanjutnya.
-                  </p>
-                  <button
-                    onClick={resetForm}
-                    className="inline-block mt-4 text-sm font-semibold text-green-700 underline hover:text-green-900"
-                  >
-                    Edit atau Daftarkan Orang Lain
-                  </button>
-                </div>
-              ) : (
-                <form onSubmit={handleSubmit}>
-                  <input
-                    type="text"
-                    placeholder="Nama Lengkap"
-                    required
-                    value={name}
-                    onChange={(e) => setName(e.target.value)}
-                    aria-label="Nama lengkap"
-                    className="w-full mb-3 px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-2 focus:ring-buah"
-                  />
-                  <input
-                    type="email"
-                    placeholder="Email aktif"
-                    required
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
-                    aria-label="Email aktif"
-                    className="w-full mb-3 px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-2 focus:ring-buah"
-                  />
-                  <input
-                    type="tel"
-                    placeholder="Nomor WhatsApp (contoh: 62812xxxx)"
-                    required
-                    value={wa}
-                    onChange={(e) => setWa(e.target.value)}
-                    aria-label="Nomor WhatsApp"
-                    className="w-full mb-3 px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-2 focus:ring-buah"
-                  />
-                  <input
-                    type="text"
-                    placeholder="Instansi / Sekolah"
-                    value={instansi}
-                    onChange={(e) => setInstansi(e.target.value)}
-                    aria-label="Instansi atau sekolah"
-                    className="w-full mb-3 px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-2 focus:ring-buah"
-                  />
-                  <input
-                    type="text"
-                    placeholder="Asal Provinsi"
-                    value={provinsi}
-                    onChange={(e) => setProvinsi(e.target.value)}
-                    aria-label="Asal provinsi"
-                    className="w-full mb-4 px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-2 focus:ring-buah"
-                  />
-                  <button
-                    type="submit"
-                    className="w-full bg-buah text-white font-bold py-3 rounded-full hover:bg-biru transition"
-                  >
-                    Kirim Pendaftaran
-                  </button>
-                </form>
-              )}
-            </div>
+          <FormulirPelatihanTerbaru wa="628991945123" waTampil="0899-1945-123" />
+        </div>
+      </section>
 
-            {/* KOLOM KANAN: DETAIL KEGIATAN (ACCORDION) */}
-            <div className="space-y-4">
-              <div className="bg-white rounded-2xl border border-krem overflow-hidden shadow">
-                <button
-                  onClick={() => toggleAccordion(0)}
-                  className="flex items-center justify-between gap-3 w-full bg-buah text-white font-semibold px-5 py-4 text-left hover:bg-[#e3491d] transition"
-                >
-                  <span>
-                    <i className="fas fa-book-open mr-2"></i>Tentang Pelatihan
-                  </span>
-                  <i
-                    className={`fas fa-chevron-down transition-transform ${openAccordion === 0 ? "rotate-180" : ""}`}
-                  ></i>
-                </button>
-                <div
-                  className={`${openAccordion === 0 ? "" : "hidden"} px-5 py-4 text-gray-600 leading-relaxed`}
-                >
-                  <p>
-                    Kegiatan ini membekali peserta untuk menganalisis hasil asesmen sesuai tujuan pembelajaran guna memetakan kebutuhan dan pola kesulitan murid secara akurat. Melalui penyusunan kelompok dukungan belajar yang fleksibel dan rencana tindak lanjut yang terarah, peserta akan menghasilkan produk nyata berupa LKP, templat peta kebutuhan, serta rencana tindak lanjut yang adaptif untuk diterapkan di kelas.
-                  </p>
-                </div>
-              </div>
-
-              <div className="bg-white rounded-2xl border border-krem overflow-hidden shadow">
-                <button
-                  onClick={() => toggleAccordion(1)}
-                  className="flex items-center justify-between gap-3 w-full bg-buah text-white font-semibold px-5 py-4 text-left hover:bg-[#e3491d] transition"
-                >
-                  <span>
-                    <i className="fas fa-graduation-cap mr-2"></i>Apa yang Akan
-                    Dipelajari
-                  </span>
-                  <i
-                    className={`fas fa-chevron-down transition-transform ${openAccordion === 1 ? "rotate-180" : ""}`}
-                  ></i>
-                </button>
-                <div
-                  className={`${openAccordion === 1 ? "" : "hidden"} px-5 py-4 text-gray-600 leading-relaxed`}
-                >
-                  <ul className="space-y-2">
-                    <li>
-                      <i className="fas fa-check-circle text-buah mr-2"></i>
-                      Menganalisis hasil asesmen dengan bantuan AI
-                    </li>
-                    <li>
-                      <i className="fas fa-check-circle text-buah mr-2"></i>
-                      Merekap capaian per tujuan pembelajaran.
-                    </li>
-                    <li>
-                      <i className="fas fa-check-circle text-buah mr-2"></i>
-                      Mengidentifikasi pola kesalahan dan miskonsepsi.
-                    </li>
-                    <li>
-                      <i className="fas fa-check-circle text-buah mr-2"></i>
-                      Menyusun peta kebutuhan belajar murid
-                    </li>
-                  </ul>
-                </div>
-              </div>
-
-              <div className="bg-white rounded-2xl border border-krem overflow-hidden shadow">
-                <button
-                  onClick={() => toggleAccordion(2)}
-                  className="flex items-center justify-between gap-3 w-full bg-buah text-white font-semibold px-5 py-4 text-left hover:bg-[#e3491d] transition"
-                >
-                  <span>
-                    <i className="fas fa-gift mr-2"></i>Fasilitas
-                  </span>
-                  <i
-                    className={`fas fa-chevron-down transition-transform ${openAccordion === 2 ? "rotate-180" : ""}`}
-                  ></i>
-                </button>
-                <div
-                  className={`${openAccordion === 2 ? "" : "hidden"} px-5 py-4 text-gray-600 leading-relaxed`}
-                >
-                  <ul className="space-y-3">
-                    <li className="flex items-start gap-3">
-                      <span className="shrink-0 w-9 h-9 rounded-full bg-white ring-2 ring-buah text-buah flex items-center justify-center">
-                        <i className="fas fa-certificate"></i>
-                      </span>
-                      <span className="text-gray-700">
-                        <strong className="text-biru">E-Sertifikat Pelatihan</strong>{" "}
-                        Berlaku untuk SKP dll.
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <span className="shrink-0 w-9 h-9 rounded-full bg-white ring-2 ring-buah text-buah flex items-center justify-center">
-                        <i className="fas fa-play-circle"></i>
-                      </span>
-                      <span className="text-gray-700">
-                        <strong className="text-biru">Modul &amp; Pelatihan</strong>{" "}
-                        Materi pelatihan yang dapat dipelajari kapanpun.
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <span className="shrink-0 w-9 h-9 rounded-full bg-white ring-2 ring-buah text-buah flex items-center justify-center">
-                        <i className="fas fa-comments"></i>
-                      </span>
-                      <span className="text-gray-700">
-                        <strong className="text-biru">Bimbingan Intensif</strong>{" "}
-                        Sarana untuk berbagi praktik bersama mentor.
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <span className="shrink-0 w-9 h-9 rounded-full bg-white ring-2 ring-buah text-buah flex items-center justify-center">
-                        <i className="fas fa-headset"></i>
-                      </span>
-                      <span className="text-gray-700">
-                        <strong className="text-biru">Dokumen Penundukung</strong>{" "}
-                        Daftar Hadir, Surat Undangan, Laporan Pengembangan
-                      </span>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
+      {/* ===== CTA: AJUKAN FASILITAS PELATIHAN LALU ===== */}
+      <section className="bg-krem">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 text-center">
+          <Link
+            href="/program/mandiri-belajar#formulir"
+            className="inline-flex w-full items-center justify-center rounded-full bg-biru px-10 py-4 text-base font-bold text-white shadow-lg transition hover:bg-buah md:text-lg sm:w-auto"
+          >
+            <i className="fas fa-box-open mr-2"></i>
+            Ajukan Fasilitas Pelatihan yang Telah Lalu
+          </Link>
         </div>
       </section>
 

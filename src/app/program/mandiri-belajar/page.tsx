@@ -1,55 +1,6 @@
-"use client";
-
-import { useState } from "react";
+import PengajuanMandiriBelajar from "@/components/PengajuanMandiriBelajar";
 
 export default function MandiriBelajarPage() {
-  const [formSubmitted, setFormSubmitted] = useState(false);
-  const [name, setName] = useState("");
-  const [email, setEmail] = useState("");
-  const [wa, setWa] = useState("");
-  const [instansi, setInstansi] = useState("");
-  const [provinsi, setProvinsi] = useState("");
-
-  function handleSubmit(e: React.FormEvent) {
-    e.preventDefault();
-    if (!name || !email || !wa) {
-      alert("Mohon lengkapi nama, email, dan nomor WA.");
-      return;
-    }
-
-    const msg = encodeURIComponent(
-      "Halo Admin Pendidik Cendekia, saya ingin mengajukan Fasilitas Mandiri Belajar.\n" +
-        "Nama: " +
-        name +
-        "\n" +
-        "Email: " +
-        email +
-        "\n" +
-        "WA: " +
-        wa +
-        "\n" +
-        "Instansi: " +
-        instansi +
-        "\n" +
-        "Asal Provinsi: " +
-        provinsi +
-        "\n\n" +
-        "Mohon info lebih lanjut untuk pembayaran dan akses materi."
-    );
-
-    window.open("https://wa.me/628991945123?text=" + msg, "_blank");
-    setFormSubmitted(true);
-  }
-
-  function resetForm() {
-    setFormSubmitted(false);
-    setName("");
-    setEmail("");
-    setWa("");
-    setInstansi("");
-    setProvinsi("");
-  }
-
   return (
     <>
       {/* ===== APA ITU BELAJAR MANDIRI ===== */}
@@ -147,87 +98,10 @@ export default function MandiriBelajarPage() {
           </div>
 
           <div className="grid md:grid-cols-2 gap-8 items-start">
-            <div className="bg-krem rounded-3xl border border-buah/20 p-6 md:p-8">
-              <div className="bg-biru text-white rounded-2xl px-5 py-4 mb-6 shadow-lg shadow-biru/40 border-b-4 border-biru/60">
-                <h2 className="text-xl md:text-2xl font-bold">
-                  <i className="fas fa-pen-to-square mr-2"></i>Pengajuan
-                  Fasilitas Mandiri Belajar
-                </h2>
-                <p className="text-white/80 text-sm mt-1">
-                  Isi data di bawah, klik Kirim. Data otomatis terkirim ke
-                  WhatsApp admin untuk konfirmasi.
-                </p>
-              </div>
-              {formSubmitted ? (
-                <div className="text-center bg-green-50 border border-green-200 rounded-2xl p-6">
-                  <h3 className="text-green-800 font-bold mb-2">
-                    Terima kasih!
-                  </h3>
-                  <p className="text-green-700 text-sm">
-                    Pendaftaran Anda telah dikirim. Admin akan menghubungi via
-                    WhatsApp untuk konfirmasi.
-                  </p>
-                  <button
-                    onClick={resetForm}
-                    className="inline-block mt-4 text-sm font-semibold text-green-700 underline hover:text-green-900"
-                  >
-                    Edit atau Daftarkan Orang Lain
-                  </button>
-                </div>
-              ) : (
-                <form onSubmit={handleSubmit}>
-                  <input
-                    type="text"
-                    placeholder="Nama Lengkap"
-                    required
-                    value={name}
-                    onChange={(e) => setName(e.target.value)}
-                    aria-label="Nama lengkap"
-                    className="w-full mb-3 px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-2 focus:ring-buah"
-                  />
-                  <input
-                    type="email"
-                    placeholder="Email aktif"
-                    required
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
-                    aria-label="Email aktif"
-                    className="w-full mb-3 px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-2 focus:ring-buah"
-                  />
-                  <input
-                    type="tel"
-                    placeholder="Nomor WhatsApp (contoh: 62812xxxx)"
-                    required
-                    value={wa}
-                    onChange={(e) => setWa(e.target.value)}
-                    aria-label="Nomor WhatsApp"
-                    className="w-full mb-3 px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-2 focus:ring-buah"
-                  />
-                  <input
-                    type="text"
-                    placeholder="Instansi / Sekolah"
-                    value={instansi}
-                    onChange={(e) => setInstansi(e.target.value)}
-                    aria-label="Instansi atau sekolah"
-                    className="w-full mb-3 px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-2 focus:ring-buah"
-                  />
-                  <input
-                    type="text"
-                    placeholder="Asal Provinsi"
-                    value={provinsi}
-                    onChange={(e) => setProvinsi(e.target.value)}
-                    aria-label="Asal provinsi"
-                    className="w-full mb-4 px-4 py-3 rounded-xl border border-gray-200 bg-white focus:outline-none focus:ring-2 focus:ring-buah"
-                  />
-                  <button
-                    type="submit"
-                    className="w-full bg-buah text-white font-bold py-3 rounded-full hover:bg-biru transition"
-                  >
-                    Kirim Pendaftaran
-                  </button>
-                </form>
-              )}
-            </div>
+            <PengajuanMandiriBelajar
+              wa="628991945123"
+              waTampil="0899-1945-123"
+            />
 
             <div className="flex flex-col items-center">
               <div className="w-full max-w-xs rounded-xl overflow-hidden shadow-2xl">
