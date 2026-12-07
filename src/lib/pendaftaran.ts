@@ -59,17 +59,18 @@ export function lacakKonversi(opts: TrackingIklanForm & { value?: number }): voi
   const gtag = (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag;
   if (!gtag) return;
 
-  const value = opts.value ?? 1;
-
   if (opts.gaEventName) {
-    gtag("event", opts.gaEventName, { value });
+    gtag("event", opts.gaEventName);
   }
 
   if (opts.googleAdsId && opts.conversionLabel) {
-    gtag("event", "conversion", {
+    const payload: Record<string, unknown> = {
       send_to: `${opts.googleAdsId}/${opts.conversionLabel}`,
-      value,
-      currency: "IDR",
-    });
+    };
+    if (opts.value !== undefined) {
+      payload.value = opts.value;
+      payload.currency = "IDR";
+    }
+    gtag("event", "conversion", payload);
   }
 }
