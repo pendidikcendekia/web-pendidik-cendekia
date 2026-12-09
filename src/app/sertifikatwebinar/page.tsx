@@ -18,13 +18,22 @@ export const metadata: Metadata = {
 
 const tracking = {
   googleTagId: "G-R48XP79CRQ",
+  googleAdsId: "AW-18548000764",
+  conversionLabel: "6MRcCKPJp8cdEPyPsIxF",
 };
 
 export default function SertifikatWebinarPage() {
   return (
     <>
       <GoogleTagIklan tracking={tracking} />
-      <SertifikatWebinar wa="628991945123" waTampil="0899-1945-123" />
+      <SertifikatWebinar
+        wa="628991945123"
+        waTampil="0899-1945-123"
+        tracking={{
+          googleAdsId: tracking.googleAdsId,
+          conversionLabel: tracking.conversionLabel,
+        }}
+      />
     </>
   );
 }

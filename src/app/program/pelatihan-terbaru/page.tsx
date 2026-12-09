@@ -2,15 +2,12 @@ import Link from "next/link";
 import FormulirPelatihanTerbaru from "@/components/FormulirPelatihanTerbaru";
 import GoogleTagIklan from "@/components/GoogleTagIklan";
 
-const TRACKING_PENDAFTARAN = {
-  googleAdsId: "AW-18548000764",
-  conversionLabel: "6MRcCKPJp8cdEPyPsIxF",
-};
+const GOOGLE_ADS_ID = "AW-18548000764";
 
 export default function PelatihanTerbaruPage() {
   return (
     <>
-      <GoogleTagIklan tracking={{ googleAdsId: TRACKING_PENDAFTARAN.googleAdsId }} />
+      <GoogleTagIklan tracking={{ googleAdsId: GOOGLE_ADS_ID }} />
       {/* ===== HERO PELATIHAN TERBARU ===== */}
       <section className="hero-orange relative overflow-hidden text-white">
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-20 text-center">
@@ -103,11 +100,7 @@ export default function PelatihanTerbaruPage() {
             <div className="w-20 h-1 bg-buah mx-auto rounded-full mt-5"></div>
           </div>
 
-          <FormulirPelatihanTerbaru
-            wa="628991945123"
-            waTampil="0899-1945-123"
-            tracking={TRACKING_PENDAFTARAN}
-          />
+          <FormulirPelatihanTerbaru wa="628991945123" waTampil="0899-1945-123" />
         </div>
       </section>
 

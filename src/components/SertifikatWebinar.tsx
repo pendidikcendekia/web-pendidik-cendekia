@@ -2,10 +2,15 @@
 
 import { useMemo, useState } from "react";
 import styles from "./SertifikatWebinar.module.css";
+import { lacakKonversi } from "@/lib/pendaftaran";
 
 type Props = {
   wa: string;
   waTampil: string;
+  tracking?: {
+    googleAdsId?: string;
+    conversionLabel?: string;
+  };
 };
 
 const temaList = [
@@ -88,7 +93,7 @@ function fallbackDataUri(type: string): string {
   return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
 }
 
-export default function SertifikatWebinar({ wa, waTampil }: Props) {
+export default function SertifikatWebinar({ wa, waTampil, tracking }: Props) {
   const [nama, setNama] = useState("");
   const [instansi, setInstansi] = useState("");
   const [provinsi, setProvinsi] = useState("");
@@ -163,6 +168,10 @@ ${formattedThemes}
 Mohon informasi langkah selanjutnya untuk akses rekaman materi dan penerbitan e-sertifikat. Terima kasih.`;
 
     lacakKlik();
+    lacakKonversi({
+      googleAdsId: tracking?.googleAdsId,
+      conversionLabel: tracking?.conversionLabel,
+    });
     window.open(`https://wa.me/${wa}?text=${encodeURIComponent(pesan)}`, "_blank", "noopener,noreferrer");
   }
 
