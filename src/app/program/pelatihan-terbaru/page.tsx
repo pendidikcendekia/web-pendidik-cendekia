@@ -39,7 +39,7 @@ export default function PelatihanTerbaruPage() {
           <div className="grid md:grid-cols-2">
             <div className="bg-krem p-3 flex items-center justify-center">
               <img
-                src="/assets/flyer/pamflet-091226.webp"
+                src="/assets/flyer/pamflet-231226.webp"
                 alt="Flyer Pelatihan Terdekat"
                 className="w-full max-w-sm h-auto rounded-2xl shadow-2xl"
               />
@@ -49,14 +49,14 @@ export default function PelatihanTerbaruPage() {
                 PELATIHAN TERDEKAT
               </span>
               <h2 className="text-2xl md:text-3xl font-bold text-biru mb-3">
-                Bedah Hasil Asesmen: Langkah Praktis Menyusun Peta Kebutuhan Belajar Murid
+                Desain Pembelajaran Mendalam: Mewujudkan Peta Kebutuhan Murid ke Rencana Ajar Berbantuan AI
               </h2>
               <p className="text-gray-600 mb-6">
-                Pelatihan peningkatan kompetensi guru dalam membaca contoh hasil asesmen, menghubungkan butir atau tugas dengan tujuan pembelajaran, menemukan pola capaian dan kesulitan, lalu menyusun peta kebutuhan murid serta rancangan tindak lanjut dengan bantuan AI. 
+                Pelatihan peningkatan kompetensi GTK dalam menyusun rencana ajar utuh berbasis kebutuhan belajar murid dengan prinsip Pembelajaran Mendalam (memahami, mengaplikasi, merefleksi) dan integrasi AI yang selaras dengan konteks kelas. 
               </p>
               <ul className="space-y-2 mb-6 text-biru">
                 <li>
-                  <i className="fas fa-calendar-day text-buah w-6"></i> Rabu, 09
+                  <i className="fas fa-calendar-day text-buah w-6"></i> Rabu, 23
                   Desember 2026
                 </li>
                 <li>
@@ -174,7 +174,7 @@ export default function PelatihanTerbaruPage() {
             </div>
             <div className="order-first md:order-last bg-krem p-3 flex items-center justify-center">
               <img
-                src="/assets/flyer/contoh-sertifikat-1.webp"
+                src="/assets/flyer/contohsertifikat-231226.webp"
                 alt="Contoh Sertifikat Kegiatan Pendidik Cendekia"
                 loading="lazy"
                 className="w-full max-w-sm h-auto rounded-2xl shadow-2xl"
