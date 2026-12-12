@@ -17,7 +17,7 @@ export default function DokumentasiKegiatan() {
           <span className="inline-block bg-white text-buah text-sm font-semibold px-4 py-1.5 rounded-full mb-3">
             REKAM JEJAK PELAKSANAAN
           </span>
-          <h2 className="text-3xl md:text-4xl font-bold text-biru">
+          <h2 className="text-xl md:text-4xl font-bold text-biru">
             Dokumentasi Kegiatan Pelatihan
           </h2>
           <p className="text-gray-500 mt-3">
