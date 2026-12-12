@@ -4,7 +4,8 @@ const images = [
   "/assets/Elemen/dokumentasi-3.webp",
   "/assets/Elemen/dokumentasi-4.webp",
   "/assets/Elemen/dokumentasi-5.webp",
-  "/assets/Elemen/dokumentasi-6.webp",
+  "/assets/Elemen/dokumentasi-7.webp",
+  "/assets/Elemen/dokumentasi-8.webp",
 ];
 
 export default function DokumentasiKegiatan() {
