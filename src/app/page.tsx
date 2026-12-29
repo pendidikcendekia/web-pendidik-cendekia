@@ -51,7 +51,7 @@ export default function Beranda() {
             </div>
             <div className="flex justify-center">
               <img
-                src="/assets/flyer/pamflet-paket-des-26.webp"
+                src="/assets/flyer/pamflet-paket-jan-27.webp"
                 alt="Flyer Paket Pelatihan Desember 2026"
                 className="w-full max-w-xs h-auto rounded-2xl shadow-2xl"
               />
@@ -82,78 +82,6 @@ export default function Beranda() {
             <div className="bg-white rounded-3xl border border-krem shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col">
               <div className="bg-krem p-3">
                 <img
-                  src="/assets/flyer/pamflet-251126.webp"
-                  alt="Flyer Webinar Pemanfaatan AI Gemini"
-                  className="w-full h-96 md:h-[28rem] object-contain rounded-xl shadow-2xl"
-                />
-              </div>
-              <div className="p-6 flex flex-col flex-grow">
-                <div className="flex flex-wrap items-center gap-2 mb-3">
-                  <span className="inline-block bg-buah text-white text-xs font-bold tracking-wider px-3 py-1 rounded-full">
-                    WEBINAR
-                  </span>
-                  <span className="inline-block border-2 border-buah text-buah text-xs font-bold px-3 py-0.5 rounded-full">
-                    32 JP
-                  </span>
-                </div>
-                <h3 className="font-bold text-biru text-lg mb-6">
-                  Pemanfaatan AI Gemini untuk Efisiensi Kerja Guru dan Tendik
-                </h3>
-                <p className="text-gray-500 text-xs mb-3">
-                  📅 Rabu, 25 November 2026 | 🕐 19.00 WIB
-                </p>
-                <div className="flex items-center justify-between gap-2 mb-6">
-                  <span className="text-buah font-bold">Hubungi Admin</span>
-                  <a
-                    href="https://wa.me/628991945123?text=Halo,%20saya%20ingin%20daftar%20Webinar%20Pemanfaatan%20Ai%20Gemini"
-                    target="_blank"
-                    className="bg-buah text-white px-4 py-2 rounded-full text-sm font-semibold hover:bg-biru transition"
-                  >
-                    Daftar via WhatsApp →
-                  </a>
-                </div>
-              </div>
-            </div>
-            {/* Pelatihan 2 */}
-            <div className="bg-white rounded-3xl border border-krem shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col">
-              <div className="bg-krem p-3">
-                <img
-                  src="/assets/flyer/pamflet-091226.webp"
-                  alt="Flyer Webinar Bedah Hasil Asesmen"
-                  className="w-full h-96 md:h-[28rem] object-contain rounded-xl shadow-2xl"
-                />
-              </div>
-              <div className="p-6 flex flex-col flex-grow">
-                <div className="flex flex-wrap items-center gap-2 mb-3">
-                  <span className="inline-block bg-buah text-white text-xs font-bold tracking-wider px-3 py-1 rounded-full">
-                    WEBINAR
-                  </span>
-                  <span className="inline-block border-2 border-buah text-buah text-xs font-bold px-3 py-0.5 rounded-full">
-                    32 JP
-                  </span>
-                </div>
-                <h3 className="font-bold text-biru text-lg mb-6">
-                  Bedah Hasil Asesmen - Langkah Praktis Menyusun Peta Kebutuhan Belajar Murid
-                </h3>
-                <p className="text-gray-500 text-xs mb-3">
-                  📅 Rabu, 09 Desember 2026 | 🕐 19.00 WIB
-                </p>
-                <div className="flex items-center justify-between gap-2 mb-6">
-                  <span className="text-buah font-bold">Hubungi Admin</span>
-                  <a
-                    href="https://wa.me/628991945123?text=Halo%20Admin%20Pendidik%20Cendekia%2C%20saya%20ingin%20daftar%20Webinar%20Langkah%20Praktis%20Memetakan%20Kebutuhan%20Murid"
-                    target="_blank"
-                    className="bg-buah text-white px-4 py-2 rounded-full text-sm font-semibold hover:bg-biru transition"
-                  >
-                    Daftar via WhatsApp →
-                  </a>
-                </div>
-              </div>
-            </div>
-            {/* Pelatihan 3 */}
-            <div className="bg-white rounded-3xl border border-krem shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col">
-              <div className="bg-krem p-3">
-                <img
                   src="/assets/flyer/pamflet-231226.webp"
                   alt="Flyer Webinar Desain Pembelajaran Mendalam"
                   className="w-full h-96 md:h-[28rem] object-contain rounded-xl shadow-2xl"
@@ -178,6 +106,78 @@ export default function Beranda() {
                   <span className="text-buah font-bold">Hubungi Admin</span>
                   <a
                     href="https://wa.me/628991945123?text=Halo%20Admin%20Pendidik%20Cendekia%2C%20saya%20ingin%20daftar%20Webinar%20Desain%20Pembelajaran%20Mendalam"
+                    target="_blank"
+                    className="bg-buah text-white px-4 py-2 rounded-full text-sm font-semibold hover:bg-biru transition"
+                  >
+                    Daftar via WhatsApp →
+                  </a>
+                </div>
+              </div>
+            </div>
+            {/* Pelatihan 2 */}
+            <div className="bg-white rounded-3xl border border-krem shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col">
+              <div className="bg-krem p-3">
+                <img
+                  src="/assets/flyer/pamflet-P270106.webp"
+                  alt="Flyer Webinar Membangun Budaya Humanis"
+                  className="w-full h-96 md:h-[28rem] object-contain rounded-xl shadow-2xl"
+                />
+              </div>
+              <div className="p-6 flex flex-col flex-grow">
+                <div className="flex flex-wrap items-center gap-2 mb-3">
+                  <span className="inline-block bg-buah text-white text-xs font-bold tracking-wider px-3 py-1 rounded-full">
+                    WEBINAR
+                  </span>
+                  <span className="inline-block border-2 border-buah text-buah text-xs font-bold px-3 py-0.5 rounded-full">
+                    32 JP
+                  </span>
+                </div>
+                <h3 className="font-bold text-biru text-lg mb-6">
+                  Menyambut Semester Genap : Membangun Budaya Kelas Humanis & Positif Berkelanjutan
+                </h3>
+                <p className="text-gray-500 text-xs mb-3">
+                  📅 Rabu, 06 Januari 2027 | 🕐 19.00 WIB
+                </p>
+                <div className="flex items-center justify-between gap-2 mb-6">
+                  <span className="text-buah font-bold">Hubungi Admin</span>
+                  <a
+                    href="https://wa.me/628991945123?text=Halo%20Admin%20Pendidik%20Cendekia%2C%20saya%20ingin%20daftar%20Webinar%20Menyambut%20Semester%20Genap%3A%20Membangun%20Budaya%20Kelas%20Humanis%20%26%20Positif"
+                    target="_blank"
+                    className="bg-buah text-white px-4 py-2 rounded-full text-sm font-semibold hover:bg-biru transition"
+                  >
+                    Daftar via WhatsApp →
+                  </a>
+                </div>
+              </div>
+            </div>
+            {/* Pelatihan 3 */}
+            <div className="bg-white rounded-3xl border border-krem shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col">
+              <div className="bg-krem p-3">
+                <img
+                  src="/assets/flyer/pamflet-P270120.webp"
+                  alt="Flyer Webinar Kuis Interaktif"
+                  className="w-full h-96 md:h-[28rem] object-contain rounded-xl shadow-2xl"
+                />
+              </div>
+              <div className="p-6 flex flex-col flex-grow">
+                <div className="flex flex-wrap items-center gap-2 mb-3">
+                  <span className="inline-block bg-buah text-white text-xs font-bold tracking-wider px-3 py-1 rounded-full">
+                    WEBINAR
+                  </span>
+                  <span className="inline-block border-2 border-buah text-buah text-xs font-bold px-3 py-0.5 rounded-full">
+                    32 JP
+                  </span>
+                </div>
+                <h3 className="font-bold text-biru text-lg mb-6">
+                  Merancang Asesmen Diagnostik Berbentuk Kuis Interaktif dengan AI (Siap Tayang di IFP)
+                </h3>
+                <p className="text-gray-500 text-xs mb-3">
+                  📅 Rabu, 20 Januari 2027 | 🕐 19.00 WIB
+                </p>
+                <div className="flex items-center justify-between gap-2 mb-6">
+                  <span className="text-buah font-bold">Hubungi Admin</span>
+                  <a
+                    href="https://wa.me/628991945123?text=Halo%20Admin%20Pendidik%20Cendekia%2C%20saya%20ingin%20daftar%20Webinar%20Merancang%20Asesmen%20Diagnostik%20Berbentuk%20Kuis%20Interaktif%20dengan%20AI"
                     target="_blank"
                     className="bg-buah text-white px-4 py-2 rounded-full text-sm font-semibold hover:bg-biru transition"
                   >

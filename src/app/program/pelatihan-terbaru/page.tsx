@@ -49,15 +49,15 @@ export default function PelatihanTerbaruPage() {
                 PELATIHAN TERDEKAT
               </span>
               <h2 className="text-2xl md:text-3xl font-bold text-biru mb-3">
-                Desain Pembelajaran Mendalam: Mewujudkan Peta Kebutuhan Murid ke Rencana Ajar Berbantuan AI
+                Menyambut Semester Genap : Membangun Budaya Kelas Humanis & Positif yang Berkelanjutan
               </h2>
               <p className="text-gray-600 mb-6">
-                Pelatihan peningkatan kompetensi GTK dalam menyusun rencana ajar utuh berbasis kebutuhan belajar murid dengan prinsip Pembelajaran Mendalam (memahami, mengaplikasi, merefleksi) dan integrasi AI yang selaras dengan konteks kelas. 
+                Pelatihan peningkatan kompetensi GTK dalam membangun budaya kelas humanis dan positif sejak hari pertama semester genap melalui perancangan pembukaan semester, kesepakatan kelas partisipatif, serta komunikasi suportif berbasis bedah skenario nyata secara daring. 
               </p>
               <ul className="space-y-2 mb-6 text-biru">
                 <li>
-                  <i className="fas fa-calendar-day text-buah w-6"></i> Rabu, 23
-                  Desember 2026
+                  <i className="fas fa-calendar-day text-buah w-6"></i> Rabu, 06
+                  Januari 2027
                 </li>
                 <li>
                   <i className="fas fa-clock text-buah w-6"></i> 19.00 - 21.00
@@ -201,8 +201,8 @@ export default function PelatihanTerbaruPage() {
               <div className="grid md:grid-cols-2">
                 <div className="bg-krem p-3 flex items-center justify-center">
                   <img
-                  src="/assets/flyer/newthumbnail-091226.webp"
-                  alt="Flyer Webinar Bedah Hasil Asesmen"
+                  src="/assets/flyer/thumbnail-P270106.webp"
+                  alt="Flyer Webinar Membangun Budaya Humanis"
                   className="w-full aspect-video object-contain rounded-xl shadow-2xl"
                   />
                 </div>
@@ -211,12 +211,12 @@ export default function PelatihanTerbaruPage() {
                     WEBINAR
                   </span>
                   <h3 className="text-xl md:text-2xl font-bold text-biru mb-3">
-                    Bedah Hasil Asesmen - Langkah Praktis Menyusun Peta Kebutuhan Belajar Murid
+                    Menyambut Semester Genap : Membangun Budaya Kelas Humanis & Positif Berkelanjutan
                   </h3>
                   <ul className="space-y-2 mb-6 text-biru">
                     <li>
                       <i className="fas fa-calendar-day text-buah w-6"></i>{" "}
-                      Rabu, 09 Desember 2026
+                      Rabu, 06 Januari 2027
                     </li>
                     <li>
                       <i className="fas fa-clock text-buah w-6"></i> 19.00 -
@@ -228,7 +228,7 @@ export default function PelatihanTerbaruPage() {
                     </li>
                   </ul>
                   <a
-                    href="https://wa.me/628991945123?text=Halo%20Admin%20Pendidik%20Cendekia%2C%20saya%20ingin%20daftar%20Webinar%20Langkah%20Praktis%20Memetakan%20Kebutuhan%20Murid."
+                    href="https://wa.me/628991945123?text=Halo%20Admin%20Pendidik%20Cendekia%2C%20saya%20ingin%20daftar%20Webinar%20Menyambut%20Semester%20Genap%3A%20Membangun%20Budaya%20Kelas%20Humanis%20%26%20Positif."
                     target="_blank"
                     className="inline-block bg-buah text-white font-bold px-8 py-3 rounded-full hover:bg-biru transition text-center"
                   >
@@ -242,8 +242,8 @@ export default function PelatihanTerbaruPage() {
               <div className="grid md:grid-cols-2">
                 <div className="bg-krem p-3 flex items-center justify-center">
                   <img
-                  src="/assets/flyer/thumbnail-231226.webp"
-                  alt="Flyer Webinar Desain Pembelajaran Mendalam"
+                  src="/assets/flyer/thumbnail-P270120.webp"
+                  alt="Flyer Webinar Kuis Interaktif"
                   className="w-full aspect-video object-contain rounded-xl shadow-2xl"
                   />
                 </div>
@@ -252,12 +252,12 @@ export default function PelatihanTerbaruPage() {
                     WEBINAR
                   </span>
                   <h3 className="text-xl md:text-2xl font-bold text-biru mb-3">
-                    Desain Pembelajaran Mendalam : Mewujudkan Peta Kebutuhan Murid ke Rencana Ajar Berbantuan AI
+                    Merancang Asesmen Diagnostik Berbentuk Kuis Interaktif dengan AI (Siap Tayang di IFP)
                   </h3>
                   <ul className="space-y-2 mb-6 text-biru">
                     <li>
                       <i className="fas fa-calendar-day text-buah w-6"></i>{" "}
-                      Rabu, 23 Desember 2026
+                      Rabu, 20 Januari 2027
                     </li>
                     <li>
                       <i className="fas fa-clock text-buah w-6"></i> 19.00 -
@@ -269,7 +269,7 @@ export default function PelatihanTerbaruPage() {
                     </li>
                   </ul>
                   <a
-                    href="https://wa.me/628991945123?text=Halo%20Admin%20Pendidik%20Cendekia%2C%20saya%20ingin%20daftar%20Webinar%20Desain%20Pembelajaran%20Mendalam"
+                    href="https://wa.me/628991945123?text=Halo%20Admin%20Pendidik%20Cendekia%2C%20saya%20ingin%20daftar%20Webinar%20Merancang%20Asesmen%20Diagnostik%20Berbentuk%20Kuis%20Interaktif%20dengan%20AI."
                     target="_blank"
                     className="inline-block bg-buah text-white font-bold px-8 py-3 rounded-full hover:bg-biru transition text-center"
                   >

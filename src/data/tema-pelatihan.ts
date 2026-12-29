@@ -39,6 +39,22 @@ export const TEMA_PELATIHAN: TemaPelatihan[] = [
       "Desain Pembelajaran Mendalam: Mewujudkan Peta Kebutuhan Murid ke Rencana Ajar Berbantuan AI",
     tanggal: "23 Desember 2026",
     tanggalISO: "2026-12-23",
+    status: "lalu",
+  },
+  {
+    id: "positif-jan27",
+    judul:
+      "Menyambut Semester Genap : Membangun Budaya Kelas Humanis & Positif yang Berkelanjutan",
+    tanggal: "06 Januari 2027",
+    tanggalISO: "2027-01-06",
+    status: "mendatang",
+  },
+  {
+    id: "diagnostik-jan27",
+    judul:
+      "Merancang Asesmen Diagnostik Berbentuk Kuis Interaktif dengan AI (Siap Tayang di IFP)",
+    tanggal: "20 Januari 2027",
+    tanggalISO: "2027-01-20",
     status: "mendatang",
   },
 ];

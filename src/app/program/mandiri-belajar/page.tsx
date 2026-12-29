@@ -208,36 +208,6 @@ export default function MandiriBelajarPage() {
             <div className="bg-white rounded-3xl border border-krem shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col">
               <div className="bg-krem p-3">
                 <img
-                  src="/assets/flyer/pamflet-111126.webp"
-                  alt="Flyer Webinar Batch 1"
-                  className="w-full h-96 md:h-[28rem] object-contain rounded-xl shadow-2xl"
-                />
-              </div>
-              <div className="p-6 flex flex-col flex-grow">
-                <div className="flex flex-wrap items-center gap-2 mb-3">
-                  <span className="inline-block bg-buah text-white text-xs font-bold tracking-wider px-3 py-1 rounded-full">
-                    Akses Materi Pelatihan
-                  </span>
-                  <span className="inline-block border-2 border-buah text-buah text-xs font-bold px-3 py-0.5 rounded-full">
-                    11 Nov 2026
-                  </span>
-                </div>
-                <h3 className="font-bold text-biru text-lg mb-6">
-                  Eksplorasi dan Pemanfaatan Canva AI
-                </h3>
-                <a
-                  href="https://wa.me/628991945123?text=Halo%20Admin%20Pendidik%20Cendekia%2C%20saya%20ingin%20belajar%20mandiri%20topik%20Canva%20Ai"
-                  target="_blank"
-                  className="mt-auto bg-buah text-white font-bold py-3 rounded-full text-center hover:bg-biru transition"
-                >
-                  Pilih Topik Ini
-                </a>
-              </div>
-            </div>
-
-            <div className="bg-white rounded-3xl border border-krem shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col">
-              <div className="bg-krem p-3">
-                <img
                   src="/assets/flyer/pamflet-251126.webp"
                   alt="Flyer Webinar Batch 2"
                   className="w-full h-96 md:h-[28rem] object-contain rounded-xl shadow-2xl"
@@ -294,6 +264,37 @@ export default function MandiriBelajarPage() {
                 </a>
               </div>
             </div>
+            
+            <div className="bg-white rounded-3xl border border-krem shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col">
+              <div className="bg-krem p-3">
+                <img
+                  src="/assets/flyer/pamflet-231226.webp"
+                  alt="Flyer Webinar Batch 4"
+                  className="w-full h-96 md:h-[28rem] object-contain rounded-xl shadow-2xl"
+                />
+              </div>
+              <div className="p-6 flex flex-col flex-grow">
+                <div className="flex flex-wrap items-center gap-2 mb-3">
+                  <span className="inline-block bg-buah text-white text-xs font-bold tracking-wider px-3 py-1 rounded-full">
+                    Akses Materi Pelatihan
+                  </span>
+                  <span className="inline-block border-2 border-buah text-buah text-xs font-bold px-3 py-0.5 rounded-full">
+                    23 Des 2026
+                  </span>
+                </div>
+                <h3 className="font-bold text-biru text-lg mb-6">
+                  Desain Pembelajaran Mendalam
+                </h3>
+                <a
+                  href="https://wa.me/628991945123?text=Halo%20Admin%20Pendidik%20Cendekia%2C%20saya%20ingin%20daftar%20Webinar%20Desain%20Pembelajaran%20Mendalam"
+                  target="_blank"
+                  className="mt-auto bg-buah text-white font-bold py-3 rounded-full text-center hover:bg-biru transition"
+                >
+                  Pilih Topik Ini
+                </a>
+              </div>
+            </div>
+            
           </div>
         </div>
       </section>
