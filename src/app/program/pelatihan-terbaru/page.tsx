@@ -39,7 +39,7 @@ export default function PelatihanTerbaruPage() {
           <div className="grid md:grid-cols-2">
             <div className="bg-krem p-3 flex items-center justify-center">
               <img
-                src="/assets/flyer/pamflet-231226.webp"
+                src="/assets/flyer/pamflet-P270106.webp"
                 alt="Flyer Pelatihan Terdekat"
                 className="w-full max-w-sm h-auto rounded-2xl shadow-2xl"
               />
@@ -52,7 +52,7 @@ export default function PelatihanTerbaruPage() {
                 Menyambut Semester Genap : Membangun Budaya Kelas Humanis & Positif yang Berkelanjutan
               </h2>
               <p className="text-gray-600 mb-6">
-                Pelatihan peningkatan kompetensi GTK dalam membangun budaya kelas humanis dan positif sejak hari pertama semester genap melalui perancangan pembukaan semester, kesepakatan kelas partisipatif, serta komunikasi suportif berbasis bedah skenario nyata secara daring. 
+                Pelatihan peningkatan kompetensi GTK dalam membangun budaya kelas humanis dan positif sejak hari pertama semester genap melalui perancangan pembukaan semester, kesepakatan kelas partisipatif, serta komunikasi suportif berkelanjutan. 
               </p>
               <ul className="space-y-2 mb-6 text-biru">
                 <li>

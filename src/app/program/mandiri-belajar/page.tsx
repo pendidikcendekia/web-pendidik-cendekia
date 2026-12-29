@@ -106,7 +106,7 @@ export default function MandiriBelajarPage() {
             <div className="flex flex-col items-center">
               <div className="w-full max-w-xs rounded-xl overflow-hidden shadow-2xl">
                 <img
-                  src="/assets/flyer/contoh-sertifikat-1.webp"
+                  src="/assets/flyer/contohsertifikat-231226.webp"
                   alt="Contoh Sertifikat"
                   className="w-full h-auto"
                 />
@@ -283,7 +283,7 @@ export default function MandiriBelajarPage() {
                   </span>
                 </div>
                 <h3 className="font-bold text-biru text-lg mb-6">
-                  Desain Pembelajaran Mendalam
+                  Desain Pembelajaran Mendalam : Mewujudkan Peta Kebutuhan Murid ke Rencana Ajar Berbantuan AI
                 </h3>
                 <a
                   href="https://wa.me/628991945123?text=Halo%20Admin%20Pendidik%20Cendekia%2C%20saya%20ingin%20daftar%20Webinar%20Desain%20Pembelajaran%20Mendalam"
@@ -294,7 +294,7 @@ export default function MandiriBelajarPage() {
                 </a>
               </div>
             </div>
-            
+
           </div>
         </div>
       </section>

@@ -31,7 +31,7 @@ export const TEMA_PELATIHAN: TemaPelatihan[] = [
       "Bedah Hasil Asesmen: Langkah Praktis Menyusun Peta Kebutuhan Belajar Murid",
     tanggal: "09 Desember 2026",
     tanggalISO: "2026-12-09",
-    status: "mendatang",
+    status: "lalu",
   },
   {
     id: "mendalam-des",
